@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://benech-22.github.io/DONT_Site/sitemap.xml
