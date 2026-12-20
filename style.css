@@ -878,3 +878,10 @@ section.paper + section { border-top: 0; }
 @media (max-width: 1000px) { .facts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; } .facts li { padding: 20px; } .facts svg { margin-bottom: 12px; } }
 @media (max-width: 900px) { section { padding: 64px 0; } }
+.legal .updated { font-size: 14px; color: var(--muted); margin: -24px 0 28px; }
+.legal .lead { color: var(--text); font-size: 18px; }
+.legal h3 { font-size: 19px; margin: 24px 0 6px; }
+.legal ul { color: var(--muted); margin: 8px 0 0; padding-left: 20px; }
+.legal li { margin: 4px 0; }
+.legal strong { color: var(--text); font-weight: 600; }
+.legal p + p { margin-top: 12px; }
